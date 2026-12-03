@@ -21,7 +21,7 @@ Try out
 -------
 
 No installation required, no account required. To use DM6 Elm visit this link:  
-[https://dmx-systems.github.io/dm6-elm-demo/](https://dmx-systems.github.io/dm6-elm-demo/)
+[https://dmx-berlin.github.io/dm6-elm-demo/](https://dmx-berlin.github.io/dm6-elm-demo/)
 
 You'll see a mostly empty page. Start creating topics by the plus-button in the bottom/left corner. Nest topics by dropping them on each other. Create associations by click-and-hold a topic, wait a short moment, then drag.
 
@@ -34,10 +34,10 @@ Support
 For getting support and for general discussion please use the [DMX Forum](https://forum.dmx.berlin).
 
 For specific bug reports or feature requests please create an issue:  
-[https://github.com/dmx-systems/dm6-elm/issues](https://github.com/dmx-systems/dm6-elm/issues)
+[https://github.com/dmx-berlin/dm6-elm/issues](https://github.com/dmx-berlin/dm6-elm/issues)
 
 
 Source code
 -----------
 
-[https://github.com/dmx-systems/dm6-elm](https://github.com/dmx-systems/dm6-elm)
+[https://github.com/dmx-berlin/dm6-elm](https://github.com/dmx-berlin/dm6-elm)

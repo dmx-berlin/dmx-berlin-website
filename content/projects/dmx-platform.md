@@ -43,13 +43,13 @@ Support
 For getting support and for general discussion please use the [DMX Forum](https://forum.dmx.berlin).
 
 For specific bug reports or feature requests please create an issue:  
-[https://github.com/dmx-systems/dmx-platform/issues](https://github.com/dmx-systems/dmx-platform/issues)
+[https://github.com/dmx-berlin/dmx-platform/issues](https://github.com/dmx-berlin/dmx-platform/issues)
 
 
 Source code
 -----------
 
-[https://github.com/dmx-systems/dmx-platform](https://github.com/dmx-systems/dmx-platform)
+[https://github.com/dmx-berlin/dmx-platform](https://github.com/dmx-berlin/dmx-platform)
 
 
 Legacy website (DeepaMehta 4)
