@@ -17,15 +17,17 @@ A DM6 Elm screen consists of *topics* and *associations*. Topics are content hol
 Topic content is stored and edited as **Markdown** (like e.g. in [Obsidian](https://obsidian.md) or GitHub). So you have headings, paragraphs, bold, italic, links, lists, ... and you can insert images. Have a look to the [Markdown Guide](https://www.markdownguide.org).
 
 
-Try out
--------
+Using DM6 Elm
+-------------
 
-No installation required, no account required. To use DM6 Elm visit this link:  
-[https://dmx-berlin.github.io/dm6-elm-demo/](https://dmx-berlin.github.io/dm6-elm-demo/)
+No installation. No registration either. Launch DM6 Elm directly in your browser. A new empty personal document is created then.  
+[http://app.dmx.berlin](http://app.dmx.berlin)
 
-You'll see a mostly empty page. Start creating topics by the plus-button in the bottom/left corner. Nest topics by dropping them on each other. Create associations by click-and-hold a topic, wait a short moment, then drag.
+To create a topic use the bottom/left "plus" button. Edit the topic's Markdown content and insert images. Arrange topics spatially like on a traditional desktop. To collapse/expand a topic click its "caret" button. Nest topics by dropping them on each other. A topic containing other topics is called a *box*. To associate 2 topics click-and-hold the 1st one, wait a short moment, then drag a line to the 2nd. To let a box occupy the entire screen use its "fullscreen" button. The browser's "back" button navigates upwards the nesting hierarchy until the *home screen* is reached. The upper/right "home" button jumps to the home screen directly.
 
-DM6 Elm is a local-first application. Content you create is stored locally **in your browser**. When you close the browser window and revisit the above link later on, your content will show up again. To transfer content to another browser, use the import/export feature (see DM6 Elm's top/right menu).
+The document you're editing is **private**, it is tight to your browser. Besides yourself no one can view it, even if the browser URL is pasted elsewhere. Furthermore the document is **persistent**. If you close the browser and revisit the above link later on, your document will show up again. This works even when you're offline.
+
+DM6 Elm supports syncing with your devices, sharing/collaborating with others, including collaboration in realtime. These functions are based on sharing a secret URL — the *Document URL*. This URL is never exposed by the DM6 Elm UI. Instead you use the tools in the upper/right application menu.
 
 
 Support
